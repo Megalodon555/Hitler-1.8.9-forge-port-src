@@ -1,0 +1,16 @@
+[
+{
+  "modid": "hitler",
+  "name": "Hitler 1.9",
+  "description": "Forge 1.8.9 port and rewrite by Keplerqq, based on the original MCP client by ProMcHacks.",
+  "version": "${version}",
+  "mcversion": "${mcversion}",
+  "url": "",
+  "updateUrl": "",
+  "authorList": ["Keplerqq"],
+  "credits": "Original MCP 1.8 client: ProMcHacks. Forge port and rewrite: Keplerqq.",
+  "logoFile": "",
+  "screenshots": [],
+  "dependencies": []
+}
+]
